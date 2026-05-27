@@ -1,0 +1,117 @@
+:root {
+  --lc-container-max: 1200px;
+  --lc-wide-max: 1200px;
+  --lc-container-padding: 1rem;
+  --lc-section-space: clamp(3rem, 6vw, 6rem);
+  --lc-stack-gap: 1.5rem;
+}
+
+@media (min-width: 576px) {
+  :root {
+    --lc-container-padding: 1.25rem;
+  }
+}
+
+@media (min-width: 768px) {
+  :root {
+    --lc-container-padding: 1.5rem;
+  }
+}
+
+.container,
+.wp-block-group.is-style-lc-container,
+.wp-block-cover.is-style-lc-container > .wp-block-cover__inner-container {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: var(--lc-container-max);
+  padding-left: var(--lc-container-padding);
+  padding-right: var(--lc-container-padding);
+  width: 100%;
+}
+
+.section {
+  padding-bottom: var(--lc-section-space);
+  padding-top: var(--lc-section-space);
+}
+
+.stack > * + * {
+  margin-block-start: var(--lc-stack-gap);
+}
+
+.cluster {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.grid-2 {
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .grid-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.alignfull > .container,
+.alignfull > .wp-block-group__inner-container .container {
+  max-width: var(--lc-container-max);
+}
+
+.wp-site-blocks .alignwide,
+.wp-site-blocks .alignfull {
+  clear: both;
+}
+
+.wp-site-blocks .alignwide {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: var(--lc-wide-max);
+  width: calc(100% - (var(--lc-container-padding) * 2));
+}
+
+.wp-site-blocks .alignfull {
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  max-width: none;
+  width: auto;
+}
+
+.wp-site-blocks .alignfull > .wp-block-group__inner-container,
+.wp-site-blocks .alignfull > .wp-block-cover__inner-container,
+.wp-site-blocks .alignfull.is-style-lc-container,
+.wp-site-blocks .alignfull.is-style-lc-container > .wp-block-group__inner-container,
+.wp-site-blocks .alignfull.is-style-lc-container > .wp-block-cover__inner-container {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: var(--lc-container-max);
+  padding-left: var(--lc-container-padding);
+  padding-right: var(--lc-container-padding);
+}
+
+.u-text-center {
+  text-align: center;
+}
+
+.u-text-left {
+  text-align: left;
+}
+
+.u-text-right {
+  text-align: right;
+}
+
+.u-max-48 {
+  max-width: 48rem;
+}
+
+.u-max-60 {
+  max-width: 60rem;
+}
+
+.u-max-72 {
+  max-width: 72rem;
+}

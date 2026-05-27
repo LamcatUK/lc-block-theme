@@ -1,0 +1,16 @@
+:root {
+  --color-base: #f6f2ea;
+  --color-contrast: #1d1b18;
+  --color-accent: #b65c2e;
+  --color-paper: #fffaf2;
+  --color-ink: #221f1a;
+  --color-sandstone: #d9c3a5;
+
+  --font-family-serif: Georgia, serif;
+  --font-family-sans: Verdana, sans-serif;
+
+  --font-size-small: 0.875rem;
+  --font-size-medium: 1rem;
+  --font-size-large: 1.125rem;
+  --font-size-xl: clamp(2rem, 4vw, 3.5rem);
+}

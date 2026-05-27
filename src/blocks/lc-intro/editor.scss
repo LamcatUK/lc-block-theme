@@ -1,0 +1,93 @@
+.wp-block-lc-intro {
+  background: rgba(182, 92, 46, 0.08);
+  padding: 1.5rem;
+}
+
+.wp-block-lc-intro.is-preview-mode.has-background-image {
+  background-image: linear-gradient(rgba(17, 14, 10, 0.42), rgba(17, 14, 10, 0.42)), var(--lc-intro-background-image);
+  background-position: var(--lc-intro-background-position, center);
+  background-size: cover;
+}
+
+.wp-block-lc-intro.is-edit-mode {
+  background: #f7f1e8 !important;
+  background-image: none !important;
+  color: #1d1b18 !important;
+}
+
+.wp-block-lc-intro.is-edit-mode::before {
+  display: none;
+}
+
+.wp-block-lc-intro .lc-intro__content {
+  position: relative;
+  z-index: 1;
+}
+
+.wp-block-lc-intro .lc-intro__form {
+  display: grid;
+  gap: 1rem;
+}
+
+.wp-block-lc-intro .lc-intro__media-meta {
+  color: #5f5147;
+  font-size: 0.9rem;
+}
+
+.wp-block-lc-intro .lc-intro__field {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.wp-block-lc-intro .lc-intro__label,
+.wp-block-lc-intro .components-base-control__label {
+  color: #5f5147;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.wp-block-lc-intro .components-base-control {
+  margin-bottom: 0;
+}
+
+.wp-block-lc-intro .components-text-control__input,
+.wp-block-lc-intro .components-textarea-control__input {
+  background: #fff;
+  border-color: #d0c2b5;
+  color: #1d1b18 !important;
+  min-height: 46px;
+}
+
+.wp-block-lc-intro .components-textarea-control__input {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.wp-block-lc-intro .block-editor-rich-text__editable {
+  background: #fff;
+  border: 1px solid #d0c2b5;
+  color: #1d1b18 !important;
+  padding: 0.75rem 0.875rem;
+}
+
+.wp-block-lc-intro.is-edit-mode .lc-intro__heading.block-editor-rich-text__editable {
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.wp-block-lc-intro.is-preview-mode.has-background-image .components-text-control__input,
+.wp-block-lc-intro.is-preview-mode.has-background-image .components-textarea-control__input,
+.wp-block-lc-intro.is-preview-mode.has-background-image .block-editor-rich-text__editable {
+  background: rgba(255, 250, 242, 0.94);
+}
+
+.wp-block-lc-intro .lc-intro__field--focal-point .components-focal-point-picker-wrapper {
+  border: 1px solid #d0c2b5;
+  overflow: hidden;
+}

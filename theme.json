@@ -1,0 +1,129 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "1200px",
+      "wideSize": "1200px"
+    },
+    "spacing": {
+      "units": [
+        "px",
+        "rem",
+        "em",
+        "%",
+        "vw",
+        "vh"
+      ]
+    },
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        {
+          "fontFamily": "Georgia, serif",
+          "name": "Serif",
+          "slug": "serif"
+        },
+        {
+          "fontFamily": "Verdana, sans-serif",
+          "name": "Sans",
+          "slug": "sans"
+        }
+      ],
+      "fontSizes": [
+        {
+          "name": "Small",
+          "size": "0.875rem",
+          "slug": "small"
+        },
+        {
+          "name": "Medium",
+          "size": "1rem",
+          "slug": "medium"
+        },
+        {
+          "name": "Large",
+          "size": "1.125rem",
+          "slug": "large"
+        },
+        {
+          "name": "Xl",
+          "size": "clamp(2rem, 4vw, 3.5rem)",
+          "slug": "xl"
+        }
+      ]
+    },
+    "color": {
+      "palette": [
+        {
+          "color": "#f6f2ea",
+          "name": "Base",
+          "slug": "base"
+        },
+        {
+          "color": "#1d1b18",
+          "name": "Contrast",
+          "slug": "contrast"
+        },
+        {
+          "color": "#b65c2e",
+          "name": "Accent",
+          "slug": "accent"
+        },
+        {
+          "color": "#fffaf2",
+          "name": "Paper",
+          "slug": "paper"
+        },
+        {
+          "color": "#221f1a",
+          "name": "Ink",
+          "slug": "ink"
+        },
+        {
+          "color": "#d9c3a5",
+          "name": "Sandstone",
+          "slug": "sandstone"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--base)",
+      "text": "var(--wp--preset--color--contrast)"
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--serif)"
+        }
+      },
+      "link": {
+        "color": {
+          "text": "var(--wp--preset--color--accent)"
+        }
+      }
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--sans)",
+      "lineHeight": "1.6"
+    },
+    "spacing": {
+      "blockGap": "1.5rem"
+    }
+  },
+  "templateParts": [
+    {
+      "name": "header",
+      "title": "Header",
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "Footer",
+      "area": "footer"
+    }
+  ]
+}

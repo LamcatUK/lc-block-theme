@@ -1,0 +1,56 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "lc/intro",
+  "version": "0.1.0",
+  "title": "LC Intro",
+  "category": "text",
+  "icon": "welcome-write-blog",
+  "description": "A simple intro block rendered with PHP.",
+  "textdomain": "lc-block-theme",
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "color": {
+      "background": true,
+      "text": true,
+      "gradients": false,
+      "link": false
+    }
+  },
+  "attributes": {
+    "eyebrow": {
+      "type": "string",
+      "default": "Start here"
+    },
+    "heading": {
+      "type": "string",
+      "default": "This is the LC Intro block"
+    },
+    "body": {
+      "type": "string",
+      "default": "Use this as a starting point for native Gutenberg block development with PHP rendering."
+    },
+    "backgroundImageUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "backgroundImageId": {
+      "type": "number"
+    },
+    "focalPoint": {
+      "type": "object",
+      "default": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./style-index.css",
+  "editorStyle": "file:./index.css",
+  "render": "file:./render.php"
+}

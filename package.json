@@ -1,0 +1,20 @@
+{
+  "name": "lc-block-theme",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "generate-theme-json": "node generate-theme-json.js",
+    "sync-blocks": "node sync-blocks.js",
+    "start": "npm-run-all generate-theme-json --parallel start:styles start:blocks",
+    "start:blocks": "wp-scripts start --webpack-copy-php",
+    "start:styles": "sass --watch src/sass:assets/css --no-source-map",
+    "build": "npm-run-all generate-theme-json build:styles build:blocks",
+    "build:blocks": "wp-scripts build --webpack-copy-php",
+    "build:styles": "sass src/sass:assets/css --no-source-map"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^30.0.0",
+    "npm-run-all": "^4.1.5",
+    "sass": "^1.89.0"
+  }
+}
